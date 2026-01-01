@@ -1,0 +1,8 @@
+streamlit
+requests
+pydantic
+pydantic-ai
+pydantic-ai-slim[groq]
+nest-asyncio
+python-dotenv
+
